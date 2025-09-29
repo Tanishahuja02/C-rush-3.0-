@@ -40,7 +40,7 @@ Compiler: Any C compiler (GCC, Turbo C, etc.)
 
 hospital.c — Main program file
 
-README.md — Project documentation
+README.me — Project documentation
 
 ⚡ Features
 
